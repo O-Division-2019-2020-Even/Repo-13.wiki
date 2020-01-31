@@ -33,6 +33,15 @@ Cutting tape by hand not only takes time, it can come with guesswork—just how 
 
 Security is always a concern when it comes to shipping customer orders, which is why kraft packing tape is such a popular option. Using an adhesive that’s activated by water, the tape adheres and melds to a shipping carton, making it impossible to remove without leaving evidence behind
 
+## DIY projects
+
+* [ Easy Tape Holder](https://www.youtube.com/watch?v=PpaPcZ2oV3k)
+* [Homemade tape dispenser With Cardboard](https://www.youtube.com/watch?v=MFC4PaZPbQ8)
+* [How To Make Tape Dispenser](https://www.youtube.com/watch?v=V_EnhK414os)
+* [DIY Tape Dispenser](https://www.youtube.com/watch?v=f8_gtraQoAE)
+* [How to make creative dispenser](https://www.youtube.com/watch?v=VEDoPNE3VbE)
+
+
 ## List of basic components required
 |Sl No|Component|Mechanism|
 |-----|---------|---------|
