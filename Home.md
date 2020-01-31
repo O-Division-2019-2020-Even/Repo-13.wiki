@@ -32,3 +32,6 @@ Cutting tape by hand not only takes time, it can come with guesswork—just how 
 ![](https://www.thepackagingcompany.us/knowledge-sharing/wp-content/uploads/2018/11/5-td-kraft.jpg)
 
 Security is always a concern when it comes to shipping customer orders, which is why kraft packing tape is such a popular option. Using an adhesive that’s activated by water, the tape adheres and melds to a shipping carton, making it impossible to remove without leaving evidence behind
+
+## List of basic components required
+|----|----|----|
