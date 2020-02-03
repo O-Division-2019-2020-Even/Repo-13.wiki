@@ -205,5 +205,11 @@ Design a Automatic Tape Dispenser machine .Which is able to cut the tapes in dif
 |7|Alert signal when tape gets over|
 |8|Indicate process completion|
 
+# Product architecture
+
+## Function tree
+
+
+
 
 
