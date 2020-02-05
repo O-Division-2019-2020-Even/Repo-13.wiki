@@ -20,7 +20,7 @@
 
 ## Clustering
 
-![](https://github.com/O-Division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(40).png)
+![](https://github.com/O-Division-2019-2020-Even/Repo-13/blob/master/ssss.JPG)
 
 ## Morphological chart
 
