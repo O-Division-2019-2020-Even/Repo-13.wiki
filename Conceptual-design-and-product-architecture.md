@@ -62,10 +62,28 @@
 |Safety|Datum|+|+|-|
 |Portability|Datum|--|--|-|
 |Cost|Datum|--|--|+|
-|User friendly|Datum|++|+|+|
-|+ score|0|19|13|10|
-|- score|0|24|24|15|
-|Total|0|-5|-11|-5|
+|User friendly|Datum|++|+|-|
+|+ score|0|19|13|4|
+|- score|0|24|24|21|
+|Total|0|-5|-11|-17|
+
+
+# JUSTIFICATION
+
+|Design idea no|Objectives|score given|justification|
+|--------------|----------|-----------|-------------|
+|2|Safety|+|It is fully automatic,no work is required from human|
+||Portability|--|Due to heavy weight and sensitivity of the machine,portable of the machine is not possible|
+||Cost|--|Materials are costly|
+||User friendly|++|Due to less human work it is user friendly|
+|3|Safety|+|It is fully automatic,no work is required from human|
+||Portability|--|It is heavy weight and fixed|
+||cost|--|Due to highly advanced technology|
+||User friendly|+|Due to less human work it is user friendly|
+|4|Safety|Due to some human manual work,there is chance of getting hurt|
+||Portability|-|The machine is fixed|
+||Cost|+|Due to semi automatic costlier parts are not required|
+||User friendly|-|Since the machine is semi automatic there is a chance of getting hurt|
 
 
 
