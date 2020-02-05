@@ -93,7 +93,7 @@
 ||Portability|--|It is heavy weight and fixed|
 ||cost|--|Due to highly advanced technology|
 ||User friendly|+|Due to less human work it is user friendly|
-|4|Safety|Due to some human manual work,there is chance of getting hurt|
+|4|Safety|-|Due to some human manual work,there is chance of getting hurt|
 ||Portability|-|The machine is fixed|
 ||Cost|+|Due to semi automatic costlier parts are not required|
 ||User friendly|-|Since the machine is semi automatic there is a chance of getting hurt|
