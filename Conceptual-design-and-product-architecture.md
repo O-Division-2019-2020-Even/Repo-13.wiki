@@ -15,7 +15,7 @@
 
 ## Function tree
 
-![](https://github.com/O-Division-2019-2020-Even/Repo-13/blob/master/function%201.JPG)
+![](https://github.com/O-Division-2019-2020-Even/Repo-13/blob/master/ss.JPG)
 
 
 ## Clustering
