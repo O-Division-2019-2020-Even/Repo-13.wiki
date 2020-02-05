@@ -26,5 +26,13 @@
 
 ![](https://github.com/O-Division-2019-2020-Even/Repo-13/blob/master/Capture.PNG)
 
+## Design 1
+
+![](https://github.com/O-Division-2019-2020-Even/Repo-13/blob/master/rehaman%202.JPG)
+
+## Design 2
+
+
+
 
 
