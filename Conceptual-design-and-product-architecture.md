@@ -39,5 +39,15 @@
 ![](https://github.com/O-Division-2019-2020-Even/Repo-13/blob/master/rehaman.JPG)
 
 
+# Identified and Prioritized Objectives
+
+1.Safety
+2.User friendly
+3.Cost
+4.Portability
+
+# Wei
+
+
 
 
