@@ -39,7 +39,7 @@ A tape dispenser is an object that holds a roll of tape and has a mechanism at o
 
 |Sl no|objectives|
 |-----|----------|
-|1|Automatic tape dispenser|
+|1|Safety|
 |2|Portable|
 |3|Machine should be User-friendly|
 |4|Easy to use| 
