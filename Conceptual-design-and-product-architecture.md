@@ -100,5 +100,15 @@
 
 
 
+# Bill of Materials 
+
+|Slno|Material with which the part is made up of|specification of the part|Quantity required|fabrication process if needed|
+|----|------------------------------------------|-------------------------|-----------------|----------------------------|
+|1|Casing|Acrylic sheet|(10*10*10)cm|4|cutting and bending|
+|2|Blades|Metal|15 cm long,2cm wide,1cm thick|3|cutting|
+|3|Housing for micro controller|acrylic sheet|(10*10*10)cm|1|laser cutting|
+|4|Dc geared motor|-|12v,60rpm|2|-|
+|5|Micro controller|Arduino mega|At2560|1|-|
+|6|IR sensor|-|Sense the tape|1|-|
 
 
