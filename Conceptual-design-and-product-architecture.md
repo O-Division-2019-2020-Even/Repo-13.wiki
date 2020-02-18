@@ -110,5 +110,5 @@
 |4|Dc geared motor|-|12v,60rpm|2|-|
 |5|Micro controller|Arduino mega|At2560|1|-|
 |6|IR sensor|-|Sense the tape|1|-|
-
+|7|Spur Gears|Fiber|Rotating|3|-|
 
