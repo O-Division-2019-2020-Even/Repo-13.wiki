@@ -112,3 +112,5 @@
 |6|IR sensor|-|Sense the tape|1|-|
 |7|Spur Gears|Fiber|Rotating|3|-|
 
+
+
