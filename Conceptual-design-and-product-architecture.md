@@ -1,4 +1,4 @@
-# # Conceptual Design and Product Architecture
+# # # Conceptual Design and Product Architecture
 
 |Sl no|Functioms|
 |-----|---------|
@@ -120,3 +120,9 @@
 
 ![](https://github.com/O-Division-2019-2020-Even/Repo-13/blob/master/WhatsApp%20Image%202020-04-18%20at%207.47.12%20AM.jpeg)
 
+# Function specification
+
+|sl no|fumction|Specification|
+|-----|--------|-------------|
+|1|dispensing tape|when the button is pressed|
+|2|cutting the tape|when button ispressed|
